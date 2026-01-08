@@ -30,7 +30,7 @@ function CardContentCustom({ closeModal, project }) {
                 </div>
 
                 <a 
-                    href={project.url}  // Ensure the URL is valid
+                    href={project.url}
                     className="mt-4 px-4 py-2 rounded text-md portfolio--link"
                     rel="noopener noreferrer"
                 >

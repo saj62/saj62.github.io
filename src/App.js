@@ -1,9 +1,11 @@
 import './App.css';
-import React from "react";
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import NavBar from './Pages/Home/NavBar';
 import Home from "./Pages/Home/Homescreen";
 import Artwork from "./Pages/Artwork";
+import About from "./Pages/About";
+import Projects from "./Pages/Dev";
+import Research from "./Pages/Research";
 
 function App() {
   return (
@@ -13,6 +15,9 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/artwork" element={<Artwork />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/dev" element={<Projects />} />
+          <Route path="/research" element={<Research />} />
           <Route path="*" element={<div>404 Not Found</div>} />
         </Routes>
       </Router>

@@ -12,9 +12,9 @@ export default function Skills() {
     return (
         <section id="Skills" className="flex justify-center items-center">
             <div className="">
-                <div className="text-purple skills--lang--title py-3">
+                {/* <div className="text-purple skills--lang--title py-3">
                     <h2>Languages and Libraries</h2>
-                </div>
+                </div> */}
                 <div className="lang-lib-skills">
                     <Container>
                         <div className="tech-icons">
@@ -79,9 +79,9 @@ export default function Skills() {
                         </div>
                     </Container>
                 </div>
-                <div className="text-purple skills--lang--title py-3">
+                {/* <div className="text-purple skills--lang--title py-3">
                     <h2>Tools and Frameworks</h2>
-                </div>
+                </div> */}
                 <div className="lang-lib-skills">
                     <Container>
                         <div className="tech-icons">

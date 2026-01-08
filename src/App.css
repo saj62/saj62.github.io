@@ -11,10 +11,10 @@ body {
   -webkit-font-smoothing: "Poppins", "bold";
   -moz-osx-font-smoothing: "Poppins", "bold";
   font-style: normal;
-  background: linear-gradient(-90deg, #d9e3f1, #edd3ee, #EAEAF6, #c8c8d8);
-  background-size: 100vw 100vh;
-  animation: gradient 15s ease infinite;
-  height: 100vh;
+  background: linear-gradient(-90deg, #FEFCFD, #FEFCFD, #FEFCFD, #FEFCFD);
+  background-size: 300% 300%;
+  animation: gradient 18s ease infinite;
+  min-height: 100vh;
 }
 
 @keyframes gradient {
@@ -156,7 +156,7 @@ p {
   font-size: 32px;
   font-style: normal;
   font-weight: 700;
-  line-height: 24 px;
+  line-height: 24px;
   cursor: pointer;
   text-align: center;
   text-decoration: none;
@@ -238,14 +238,12 @@ h2 {
 /* Heading 3 */
 h3 {
   font-size: 20px;
-  font-weight: 700;
   line-height: 30px;
 }
 
 /* Heading 4 */
 h4 {
   font-size: 20px;
-  font-weight: 600;
   line-height: 30px;
 }
 
@@ -295,19 +293,19 @@ h6 {
   text-decoration: none;
 }
 
+
 /* Navbar Content */
 .navbar--content {
   color: var(--light-purple);
-  font-size: 20px;
+  font-size: 18px;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 30px;
   cursor: pointer;
 }
 
 .navbar--content:hover {
   color: var(--ice-blue);
-  text-decoration: underline;
 }
 
 .navbar--active--content {
@@ -318,6 +316,41 @@ h6 {
 
 
 /* Hero Section Style */
+/* Prototype hero helpers */
+.hero-proto-title {
+  color: var(--light-purple);
+  font-weight: 600;
+}
+
+.hero-proto-name {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+/* Gradient text used in the prototype name */
+.hero-proto-name-gradient {
+  background: linear-gradient(90deg, #4b2fb8 0%, #5a3bd6 40%, #7ea8ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-proto-subline {
+  color: #5d5d81;
+  opacity: 0.9;
+}
+
+.hero-proto-subline a {
+  color: #5d5d81;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hero-proto-subline a:hover {
+  opacity: 0.85;
+}
+
+
 
 .hero--section--content--box {
   display: flex;
@@ -384,7 +417,7 @@ h6 {
   font-size: 32px;
   font-style: normal;
   font-weight: 700;
-  line-height: 24 px;
+  line-height: 24px;
   cursor: pointer;
   text-align: center;
 }
