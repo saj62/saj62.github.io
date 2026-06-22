@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 
 const Typewriter = () => {
   const words = [
-    " Computer Science Major",
+    " Computer Scientist",
     "n AR/VR Researcher",
     "n Artist",
     " Full Stack Developer",

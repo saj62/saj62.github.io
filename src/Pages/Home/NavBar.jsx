@@ -52,7 +52,7 @@ function NavBar() {
           } lg:block absolute lg:static top-full left-0 w-full lg:w-auto bg-white lg:bg-transparent border-b lg:border-0 border-black/5`}
         >
           <ul className="flex flex-col lg:flex-row items-center gap-4 lg:gap-8 p-6 lg:p-0">
-            <li>
+            {/* <li>
               <NavLink
                 to="/"
                 end
@@ -63,7 +63,7 @@ function NavBar() {
               >
                 Home
               </NavLink>
-            </li>
+            </li> */}
 
             <li>
               <NavLink
@@ -113,7 +113,6 @@ function NavBar() {
               </NavLink>
             </li>
 
-            {/* Optional CV link to your PDF in /public */}
             <li>
               <a
                 href={`${process.env.PUBLIC_URL}/Sarah-Jacob-Resume.pdf`}

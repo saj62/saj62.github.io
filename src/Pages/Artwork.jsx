@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSquareInstagram, faTumblr, faPinterest } from '@fortawesome/free-brands-svg-icons';
 import Footer from './Home/Footer';
 
-function Artwork() {
+export default function Artwork() {
     const [hoveredIndex, setHoveredIndex] = useState(null);
 
     const drawings = [
@@ -76,5 +76,3 @@ function Artwork() {
         </div>
     );
 }
-
-export default Artwork;
